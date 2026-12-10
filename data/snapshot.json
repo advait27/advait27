@@ -1,7 +1,7 @@
 {
   "created": "2020-10-22",
   "followers": 5,
-  "generated": "2026-12-08",
+  "generated": "2026-12-10",
   "langs": {
     "by_bytes": [
       [
@@ -87,17 +87,17 @@
   "repos": {
     "recent": [
       {
+        "description": "",
+        "language": "Python",
+        "name": "AI-Research",
+        "pushed": "2026-12-10",
+        "stars": 0
+      },
+      {
         "description": "My portfolio website",
         "language": "JavaScript",
         "name": "Advait-portfolio",
         "pushed": "2026-12-07",
-        "stars": 0
-      },
-      {
-        "description": "",
-        "language": "Python",
-        "name": "AI-Research",
-        "pushed": "2026-11-22",
         "stars": 0
       },
       {
@@ -128,11 +128,11 @@
   "schema": 1,
   "stale": false,
   "streak": {
-    "active_days": 170,
-    "all_time": 1616,
+    "active_days": 171,
+    "all_time": 1617,
     "current": 1,
-    "current_from": "2026-12-07",
-    "current_to": "2026-12-07",
+    "current_from": "2026-12-10",
+    "current_to": "2026-12-10",
     "longest": 10,
     "longest_from": "2026-09-02",
     "longest_to": "2026-09-11",
@@ -141,14 +141,6 @@
   "window": {
     "commits": 220,
     "days": [
-      [
-        "2025-12-09",
-        0
-      ],
-      [
-        "2025-12-10",
-        0
-      ],
       [
         "2025-12-11",
         0
@@ -1600,14 +1592,22 @@
       [
         "2026-12-08",
         0
+      ],
+      [
+        "2026-12-09",
+        0
+      ],
+      [
+        "2026-12-10",
+        1
       ]
     ],
-    "from": "2025-12-09",
+    "from": "2025-12-11",
     "issues": 0,
-    "prs": 13,
+    "prs": 14,
     "restricted": 1223,
     "reviews": 0,
-    "to": "2026-12-08",
-    "total": 1468
+    "to": "2026-12-10",
+    "total": 1469
   }
 }
