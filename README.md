@@ -326,7 +326,7 @@ College of Business, and the **UCD Advantage Award** (2026).
 | [EADIP](https://github.com/advait27/EADIP) | HTML | 2026-09-27 |
 | [AtlasAI](https://github.com/advait27/AtlasAI) | Python | 2026-08-30 |
 
-<sub>Generated 2026-12-10 from `data/snapshot.json`.</sub>
+<sub>Generated 2026-12-11 from `data/snapshot.json`.</sub>
 
 <!-- data:end -->
 
