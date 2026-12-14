@@ -297,36 +297,36 @@ College of Business, and the **UCD Advantage Award** (2026).
 
 | | |
 |:--|--:|
-| Contributions (365 days) | 1,472 |
-| Commits / pull requests / reviews | 222 / 15 / 0 |
-| Current streak | 1 days |
+| Contributions (365 days) | 1,475 |
+| Commits / pull requests / reviews | 224 / 16 / 0 |
+| Current streak | 2 days |
 | Longest streak | 10 days |
-| All-time contributions | 1,620 |
-| Active days since 2020 | 172 |
+| All-time contributions | 1,623 |
+| Active days since 2020 | 173 |
 | Public repositories | 38 |
 
 **Languages, measured — by primary language of repository**
 
 | | |
 |:--|--:|
-| Python | 47% (18) |
+| Python | 45% (17) |
 | Jupyter Notebook | 37% (14) |
-| HTML | 11% (4) |
+| HTML | 13% (5) |
 | JavaScript | 5% (2) |
 
-<sub>Ranked by bytes instead, this reads as 73% Jupyter Notebook — notebooks store rendered cell outputs as base64 in their own JSON, and Linguist counts those plots as authored code.</sub>
+<sub>Ranked by bytes instead, this reads as 71% Jupyter Notebook — notebooks store rendered cell outputs as base64 in their own JSON, and Linguist counts those plots as authored code.</sub>
 
 **Most recently pushed**
 
 | | | |
 |:--|:--|--:|
-| [AI-Research](https://github.com/advait27/AI-Research) | Python | 2026-12-13 |
+| [AI-Research](https://github.com/advait27/AI-Research) | HTML | 2026-12-14 |
 | [Advait-portfolio](https://github.com/advait27/Advait-portfolio) | JavaScript | 2026-12-07 |
 | [Krypton](https://github.com/advait27/Krypton) | Python | 2026-11-01 |
 | [EADIP](https://github.com/advait27/EADIP) | HTML | 2026-09-27 |
 | [AtlasAI](https://github.com/advait27/AtlasAI) | Python | 2026-08-30 |
 
-<sub>Generated 2026-12-13 from `data/snapshot.json`.</sub>
+<sub>Generated 2026-12-14 from `data/snapshot.json`.</sub>
 
 <!-- data:end -->
 
